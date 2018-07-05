@@ -5,6 +5,14 @@ Last updated for version 1.2
 
 You can use these filters inside your theme functions.php file or in a plugin.
 
+*   [`widget_subtitles_element`](#filter-widget_subtitles_element)
+*   [`widget_subtitles_classes`](#filter-widget_subtitles_classes)
+*   [`widget_subtitles_default_location`](#filter-widget_subtitles_default_location)
+*   [`widget_subtitles_edit_location_capability`](#filter-widget_subtitles_edit_location_capability)
+*   [`widget_subtitles_available_locations`](#filter-widget_subtitles_available_locations)
+*   [`widget_subtitles_add_subtitle`](#filter-widget_subtitles_add_subtitle)
+*   [`widget_subtitle`](#filter-widget_subtitle)
+
 ***
 
 ### Filter: `widget_subtitles_element`
