@@ -1,4 +1,4 @@
-# Welcome to the View Admin As wiki!
+# Welcome to the Widget Subtitles wiki!
 Last updated for version 1.2
 
 ## Documentation
