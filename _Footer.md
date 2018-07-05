@@ -1,0 +1,1 @@
+![Widget Subtitles](https://raw.githubusercontent.com/JoryHogeveen/widget-subtitles/master/.github/assets/banner-772x250.jpg)
