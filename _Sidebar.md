@@ -7,4 +7,4 @@
 * [Donate - Buy me a coffee!](https://www.keraweb.nl/donate.php?for=widget-subtitles)
 
 ![View Admin As](https://github.com/JoryHogeveen/widget-subtitles/blob/master/.github/assets/icon-256x256.png)
-![Member of The Internet Defense League](http://internetdefenseleague.org/images/badges/final/shield_badge.png)
+![Member of The Internet Defense League](https://internetdefenseleague.org/images/badges/final/shield_badge.png)
